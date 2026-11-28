@@ -14,7 +14,7 @@
       </header>
 
       <h1>Politique de confidentialité</h1>
-      <p class="date">Dernière mise à jour : 27 novembre 2026</p>
+      <p class="date">Dernière mise à jour : 28 novembre 2026</p>
 
       <div class="box">
         <ul>
@@ -142,6 +142,17 @@
         bancaire n'est demandée.
       </p>
 
+      <h3 id="feedback">Tes avis sur l'application</h3>
+      <p>
+        Quand tu envoies un avis depuis l'application (un bug, une idée ou
+        autre chose) : ton message, son type, l'écran d'où tu viens, la version
+        de l'application, le modèle et le système de ton téléphone, ta langue,
+        la date, et les captures d'écran que tu choisis de joindre (3 au
+        maximum). Une capture peut montrer des réponses de votre couple, celles
+        de l'autre aussi. L'autre ne voit pas tes avis. Pourquoi : corriger les
+        bugs et améliorer Wiam.
+      </p>
+
       <h3 id="deletion-record">Après la suppression d'un compte</h3>
       <p>
         Pendant 24 heures, Wiam garde une empreinte de ton identifiant de
@@ -202,7 +213,7 @@
           les serveurs (AWS Lambda, Amazon API Gateway), la base de données
           (Amazon RDS, chiffrée), la connexion (Amazon Cognito), les journaux
           techniques (Amazon CloudWatch) et les secrets du service (AWS Secrets
-          Manager).
+          Manager), et les captures d'écran des avis (Amazon S3, chiffrées).
         </li>
         <li>Google : la connexion avec Google, selon ses propres règles.</li>
         <li>
@@ -239,6 +250,11 @@
           créés.
         </li>
         <li>Les choix Premium : tant que ton compte existe.</li>
+        <li>
+          Tes avis : 12 mois ; leurs captures d'écran : 90 jours. Pendant la
+          bêta, la suppression automatique des avis après 12 mois n'est pas
+          encore en place ; elle le sera avant le lancement public.
+        </li>
         <li>Les journaux techniques : 14 jours.</li>
         <li>Les sauvegardes de la base de données : jusqu'à 7 jours.</li>
         <li>L'empreinte après une suppression : 24 heures.</li>
@@ -248,8 +264,8 @@
       <p>
         Dans l'application : Paramètres, « Supprimer mon compte », puis
         « Supprimer définitivement ». Sont supprimés tout de suite : ton profil,
-        tes réponses, tes réponses « Nos rêves », tes choix Premium, les codes
-        d'invitation que tu as créés, et ton compte de connexion chez Cognito,
+        tes réponses, tes réponses « Nos rêves », tes choix Premium, tes avis et
+        leurs captures d'écran, les codes d'invitation que tu as créés, et ton compte de connexion chez Cognito,
         avec ton adresse e-mail. Ton couple prend fin : l'autre voit que votre
         couple a pris fin et peut en créer ou en rejoindre un nouveau.
       </p>
@@ -283,7 +299,12 @@
         </li>
         <li>
           le choix sur les questions de foi : ton choix explicite. Tu peux le
-          retirer à tout moment en changeant ce réglage.
+          retirer à tout moment en changeant ce réglage ;
+        </li>
+        <li>
+          tes avis : ton choix de les envoyer. Tu peux retirer ce choix en
+          écrivant à wiam.couple@gmail.com pour supprimer un avis, ou en
+          supprimant ton compte.
         </li>
       </ul>
 

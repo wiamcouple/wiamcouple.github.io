@@ -14,7 +14,7 @@
       </header>
 
       <h1>Privacy policy</h1>
-      <p class="date">Last updated: 27 November 2026</p>
+      <p class="date">Last updated: 28 November 2026</p>
 
       <div class="box">
         <ul>
@@ -121,6 +121,16 @@
         and the date. Nothing is charged and no payment details are asked for.
       </p>
 
+      <h3 id="feedback">Your feedback about the app</h3>
+      <p>
+        When you send feedback from the app (a bug, an idea or something else):
+        your message, its type, the screen you came from, the app version, your
+        phone's model and system, your language, the date, and the screenshots
+        you choose to attach (3 at most). A screenshot can show your couple's
+        answers, the other's too. The other does not see your feedback. Why: to
+        fix bugs and improve Wiam.
+      </p>
+
       <h3 id="deletion-record">After an account is deleted</h3>
       <p>
         For 24 hours, Wiam keeps a fingerprint of your sign-in identifier (a
@@ -176,7 +186,8 @@
           Amazon Web Services (AWS), in London (United Kingdom, region
           eu-west-2): the servers (AWS Lambda, Amazon API Gateway), the database
           (Amazon RDS, encrypted), sign-in (Amazon Cognito), technical logs
-          (Amazon CloudWatch) and the service's secrets (AWS Secrets Manager).
+          (Amazon CloudWatch) the service's secrets (AWS Secrets Manager), and the feedback screenshots
+          (Amazon S3, encrypted).
         </li>
         <li>Google: sign-in with Google, under Google's own rules.</li>
         <li>Gmail (Google): the messages you send to wiam.couple@gmail.com.</li>
@@ -204,6 +215,11 @@
         </li>
         <li>Invite codes: until the account that created them is deleted.</li>
         <li>Premium choices: as long as your account exists.</li>
+        <li>
+          Your feedback: 12 months; its screenshots: 90 days. During the beta,
+          the automatic deletion of feedback after 12 months is not in place
+          yet; it will be before the public launch.
+        </li>
         <li>Technical logs: 14 days.</li>
         <li>Database backups: up to 7 days.</li>
         <li>The fingerprint after a deletion: 24 hours.</li>
@@ -213,7 +229,8 @@
       <p>
         In the app: Settings, "Delete my account", then "Delete permanently".
         Deleted at once: your profile, your answers, your « Nos rêves »
-        answers, your Premium choices, the invite codes you created, and your
+        answers, your Premium choices, your feedback and its screenshots, the invite
+        codes you created, and your
         sign-in account at Cognito, with your email address. Your couple ends:
         the other sees that your couple has ended and can create or join a new
         one.
@@ -247,7 +264,12 @@
         </li>
         <li>
           the faith questions setting: your explicit choice. You can withdraw it
-          at any time by changing the setting.
+          at any time by changing the setting;
+        </li>
+        <li>
+          your feedback: your choice to send it. You can withdraw this choice
+          by writing to wiam.couple@gmail.com to delete a feedback, or by
+          deleting your account.
         </li>
       </ul>
 
