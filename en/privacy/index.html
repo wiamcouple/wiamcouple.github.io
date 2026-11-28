@@ -121,6 +121,18 @@
         and the date. Nothing is charged and no payment details are asked for.
       </p>
 
+      <h3 id="notifications">Notifications</h3>
+      <p>
+        If you accept them: your phone's notification identifier and its system
+        (iOS or Android), to send you notifications. We note which kind of
+        notification was sent to you and on which day, so it is not sent twice,
+        and we keep a delivery receipt for 24 hours at most, to remove
+        identifiers that no longer work. A notification can contain the other's
+        first name. It never contains an answer or a question. It goes through
+        Expo, then Google (Android) or Apple (iPhone), which receive your
+        phone's identifier and the text of the notification.
+      </p>
+
       <h3 id="feedback">Your feedback about the app</h3>
       <p>
         When you send feedback from the app (a bug, an idea or something else):
@@ -195,7 +207,7 @@
           GitHub Pages: hosts these pages, with no cookie or script from us.
           GitHub sees visitors' IP addresses.
         </li>
-        <li>Expo (EAS): builds the app; receives no player data.</li>
+        <li>Expo: builds the app, and sends the notifications if you accept them. Google (Firebase Cloud Messaging, Android) and Apple (Apple Push Notification service, iPhone) deliver them to your phone.</li>
         <li>
           Apple (App Store) and Google (Google Play): distribute the app, under
           their own rules.
@@ -220,6 +232,9 @@
           the automatic deletion of feedback after 12 months is not in place
           yet; it will be before the public launch.
         </li>
+        <li>Notification identifiers: until you sign out or delete your account, or as soon as they stop working.</li>
+        <li>The list of notifications sent: 30 days.</li>
+        <li>Delivery receipts: 24 hours at most.</li>
         <li>Technical logs: 14 days.</li>
         <li>Database backups: up to 7 days.</li>
         <li>The fingerprint after a deletion: 24 hours.</li>
@@ -229,8 +244,7 @@
       <p>
         In the app: Settings, "Delete my account", then "Delete permanently".
         Deleted at once: your profile, your answers, your « Nos rêves »
-        answers, your Premium choices, your feedback and its screenshots, the invite
-        codes you created, and your
+        answers, your Premium choices, your feedback and its screenshots, your notification data, the invite codes you created, and your
         sign-in account at Cognito, with your email address. Your couple ends:
         the other sees that your couple has ended and can create or join a new
         one.
@@ -268,9 +282,9 @@
         </li>
         <li>
           your feedback: your choice to send it. You can withdraw this choice
-          by writing to wiam.couple@gmail.com to delete a feedback, or by
-          deleting your account.
+          by writing to wiam.couple@gmail.com to delete a feedback, or by deleting your account;
         </li>
+        <li>notifications: your choice to accept them. You can withdraw it at any time in the app or in your phone's settings.</li>
       </ul>
 
       <h2>Age</h2>

@@ -142,6 +142,19 @@
         bancaire n'est demandée.
       </p>
 
+      <h3 id="notifications">Les notifications</h3>
+      <p>
+        Si tu les acceptes : l'identifiant de notification de ton téléphone et
+        son système (iOS ou Android), pour t'envoyer les notifications. Nous
+        notons quel type de notification t'a été envoyé et quel jour, pour ne
+        pas l'envoyer deux fois, et nous gardons au plus 24 heures un accusé
+        d'envoi, pour retirer les identifiants qui ne fonctionnent plus. Une
+        notification peut contenir le prénom de l'autre. Elle ne contient jamais
+        de réponse ni de question. Elle passe par Expo, puis par Google
+        (Android) ou Apple (iPhone), qui reçoivent l'identifiant de ton
+        téléphone et le texte de la notification.
+      </p>
+
       <h3 id="feedback">Tes avis sur l'application</h3>
       <p>
         Quand tu envoies un avis depuis l'application (un bug, une idée ou
@@ -224,7 +237,7 @@
           GitHub Pages : héberge ces pages, sans cookie ni script de notre part.
           GitHub voit l'adresse IP des visiteurs.
         </li>
-        <li>Expo (EAS) : fabrique l'application ; ne reçoit aucune donnée des joueurs.</li>
+        <li>Expo : fabrique l'application, et envoie les notifications si tu les acceptes. Google (Firebase Cloud Messaging, Android) et Apple (Apple Push Notification service, iPhone) les livrent sur ton téléphone.</li>
         <li>
           Apple (App Store) et Google (Google Play) : distribuent l'application,
           selon leurs propres règles.
@@ -255,6 +268,9 @@
           bêta, la suppression automatique des avis après 12 mois n'est pas
           encore en place ; elle le sera avant le lancement public.
         </li>
+        <li>Les identifiants de notification : jusqu'à ta déconnexion ou la suppression de ton compte, ou dès qu'ils ne fonctionnent plus.</li>
+        <li>La liste des notifications envoyées : 30 jours.</li>
+        <li>Les accusés d'envoi : 24 heures au plus.</li>
         <li>Les journaux techniques : 14 jours.</li>
         <li>Les sauvegardes de la base de données : jusqu'à 7 jours.</li>
         <li>L'empreinte après une suppression : 24 heures.</li>
@@ -264,8 +280,7 @@
       <p>
         Dans l'application : Paramètres, « Supprimer mon compte », puis
         « Supprimer définitivement ». Sont supprimés tout de suite : ton profil,
-        tes réponses, tes réponses « Nos rêves », tes choix Premium, tes avis et
-        leurs captures d'écran, les codes d'invitation que tu as créés, et ton compte de connexion chez Cognito,
+        tes réponses, tes réponses « Nos rêves », tes choix Premium, tes avis et leurs captures d'écran, tes données de notification, les codes d'invitation que tu as créés, et ton compte de connexion chez Cognito,
         avec ton adresse e-mail. Ton couple prend fin : l'autre voit que votre
         couple a pris fin et peut en créer ou en rejoindre un nouveau.
       </p>
@@ -303,9 +318,9 @@
         </li>
         <li>
           tes avis : ton choix de les envoyer. Tu peux retirer ce choix en
-          écrivant à wiam.couple@gmail.com pour supprimer un avis, ou en
-          supprimant ton compte.
+          écrivant à wiam.couple@gmail.com pour supprimer un avis, ou en supprimant ton compte ;
         </li>
+        <li>les notifications : ton choix de les accepter. Tu peux le retirer à tout moment dans l'application ou dans les réglages du téléphone.</li>
       </ul>
 
       <h2>Âge</h2>
